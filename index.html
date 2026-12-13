@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ｃｒｕｓｈ♡</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: #fafafa;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+header {
+  height: 75px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  border-bottom: 1px solid #eee;
+}
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+header a {
+  color: #555;
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+.hero {
+  text-align: center;
+  padding: 110px 20px 100px;
+  background: white;
+}
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 5px;
+  color: #aaa;
+  margin-bottom: 30px;
+}
+h1 {
+  font-size: clamp(42px, 10vw, 70px);
+  font-weight: 400;
+  letter-spacing: 5px;
+  line-height: 1.35;
+}
+.hero p {
+  margin-top: 25px;
+  color: #888;
+  font-size: 13px;
+  line-height: 2.2;
+  letter-spacing: 2px;
+}
+.button {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 17px 45px;
+  background: #222;
+  color: white;
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+.section {
+  padding: 85px 8%;
+  text-align: center;
+}
+.section-title {
+  font-size: 27px;
+  font-weight: 400;
+  letter-spacing: 6px;
+}
+.subtitle {
+  margin-top: 12px;
+  font-size: 10px;
+  color: #aaa;
+  letter-spacing: 3px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 18px;
+  margin-top: 50px;
+}
+.card {
+  background: white;
+  padding: 40px 20px;
+  border: 1px solid #eee;
+}
+.number {
+  font-size: 11px;
+  color: #aaa;
+  letter-spacing: 3px;
+}
+.card h3 {
+  margin-top: 22px;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 2px;
+}
+.card p {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #999;
+  line-height: 2;
+}
+.join {
+  padding: 85px 20px;
+  text-align: center;
+  background: #222;
+  color: white;
+}
+.join p {
+  margin-top: 20px;
+  color: #bbb;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+.join .button {
+  background: white;
+  color: #222;
+}
+footer {
+  padding: 30px;
+  text-align: center;
+  color: #aaa;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">ｃｒｕｓｈ♡</div>
+  <a href="#about">ABOUT</a>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="eyebrow">WELCOME TO CRUSH</div>
+    <h1>Find your<br>special someone.</h1>
+    <p>
+      まだ知らない誰かと、つながる場所。<br>
+      あなたらしい出会いをここから。
+    </p>
+    <a class="button" href="#about">DISCOVER MORE</a>
+  </section>
+
+  <section class="section" id="about">
+    <div class="section-title">ABOUT</div>
+    <div class="subtitle">A PLACE TO CONNECT</div>
+
+    <div class="cards">
+      <div class="card">
+        <div class="number">01 / PROFILE</div>
+        <h3>YOUR PROFILE</h3>
+        <p>あなたらしさを表現する<br>自分だけのプロフィール。</p>
+      </div>
+
+      <div class="card">
+        <div class="number">02 / COMMUNITY</div>
+        <h3>CONNECT</h3>
+        <p>気になる人とつながる。<br>新しい交流のきっかけに。</p>
+      </div>
+
+      <div class="card">
+        <div class="number">03 / DIAGNOSIS</div>
+        <h3>LOVE DIAGNOSIS</h3>
+        <p>恋愛傾向や相性を診断。<br>新しい自分を見つけよう。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="join">
+    <div class="section-title">JOIN US</div>
+    <p>YOUR STORY STARTS HERE.</p>
+    <a class="button" href="#about">COMING SOON</a>
+  </section>
+</main>
+
+<footer>
+  © 2026 ｃｒｕｓｈ♡
+</footer>
+
+</body>
+</html>
